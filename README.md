@@ -3,7 +3,7 @@
 <p align="center"><strong>Software Engineer · AI, Machine Learning &amp; Backend Systems</strong></p>
 
 <p align="center">
-  <a href="https://gauranggupta-dev.netlify.app/"><img src="https://img.shields.io/badge/View%20Portfolio-B9F34A?style=for-the-badge" alt="View my portfolio"></a>
+  <a href="https://gauranggupta-dev.netlify.app/"><img src="https://img.shields.io/badge/View%20Portfolio-D97757?style=for-the-badge" alt="View my portfolio"></a>
   <a href="https://www.linkedin.com/in/gaurang-gupta1904/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Gaurang Gupta on LinkedIn"></a>
   <a href="mailto:gauranggupta192004@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-173354?style=for-the-badge" alt="Email Gaurang Gupta"></a>
 </p>
