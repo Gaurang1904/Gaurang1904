@@ -21,7 +21,7 @@ I build AI tools and the backend systems that run them. Two of my projects start
 
 ## Tools I use
 
-- **Languages** · Python, TypeScript, SQL
+- **Languages** · C++, Python, TypeScript, SQL
 - **AI & data** · PyTorch, scikit-learn, pandas, OpenCV
 - **Backend & infrastructure** · FastAPI, Flask, PostgreSQL, Redis, Docker
 
